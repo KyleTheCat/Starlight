@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Starlight widget palette: black card, star-gold accent. Same in light and dark. -->
+    <color name="widget_primary_container">#F2D16B</color>
+    <color name="widget_on_primary_container">#1A1400</color>
+
+    <!-- Like and skip buttons: dark chip with a gold icon -->
+    <color name="widget_tertiary_container">#1C1C1C</color>
+    <color name="widget_on_tertiary_container">#F2D16B</color>
+
+    <!-- Play button -->
+    <color name="widget_play_button_low_bg">@color/widget_primary_container</color>
+    <color name="widget_play_button_low_icon">@color/widget_on_primary_container</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget Theme for Android 12+ with Dynamic Colors -->
+    <style name="Theme.Starlight.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_star_animated</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.Starlight</item>
+    </style>
+
+    <style name="Theme.Widget.Starlight" parent="@android:style/Theme.DeviceDefault.DayNight" />
+</resources>
